@@ -1,4 +1,4 @@
-# 簡介 -- ci0 微型編譯器框架
+# 簡介 -- ci0 編譯器框架
 
 [c6 編譯器](https://github.com/ccc-c/c6/) 是陳鍾誠修改自 [c4](https://github.com/rswier/c4) 的衍生作品。
 
