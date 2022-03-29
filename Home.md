@@ -1,6 +1,8 @@
-# 簡介 -- c6 編譯器 
+# 簡介 -- ci0 微型編譯器框架
 
 [c6 編譯器](https://github.com/ccc-c/c6/) 是陳鍾誠修改自 [c4](https://github.com/rswier/c4) 的衍生作品。
+
+[ci0 微型編譯器框架](https://github.com/ccc-sp/ci0/) 是由 [c6](https://github.com/ccc-c/c6/) 模組化而來的，提供《 lex/ obj / vm /compiler 》等模組，方便您學習如何創造新的程式語言與編譯器。
 
 [c4](https://github.com/rswier/c4) 是 [Robert Swierczek](https://github.com/rswier/) 寫的一個小型 C 語言編譯器，全部 527 行的原始碼都在 [c4.c](https://github.com/rswier/c4/blob/master/c4.c) 裏 。
 
