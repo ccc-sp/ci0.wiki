@@ -1,6 +1,6 @@
 # 簡介 -- ci0 編譯器框架
 
-[ci0 編譯器框架](https://github.com/ccc-sp/ci0/) 是由 [c6](https://github.com/ccc-c/c6/) 模組化而來的，提供《 lex/ obj / vm /compiler 》等模組，方便您學習如何創造新的程式語言與編譯器。
+[ci0 編譯器框架](https://github.com/ccc-sp/ci0/) 是由 [c6](https://github.com/ccc-c/c6/) 模組化而來的，提供《 lex /compiler / jit / obj / vm 》等模組，方便您學習如何創造新的程式語言與編譯器。
 
 [c6 編譯器](https://github.com/ccc-c/c6/) 是陳鍾誠修改自 [c4](https://github.com/rswier/c4) 的衍生作品。
 
